@@ -9,7 +9,7 @@ seaborn>=0.13.2
 # Machine learning algorithms & scoring models
 scikit-learn>=1.4.1
 xgboost>=2.0.3
-lightgbm>=4.3.0
+lightgbm>=4.7.0
 
 # ML Experiment tracking & model versioning
 mlflow>=2.11.3
