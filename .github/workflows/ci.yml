@@ -46,7 +46,7 @@ jobs:
             --junitxml=pytest-results.xml
       - name: Upload test evidence
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: python-${{ matrix.python-version }}-test-evidence
           path: |
@@ -73,7 +73,7 @@ jobs:
         run: |
           python -m pip install dist/*.whl
           algoquant-backtest --rows 256 --seed 20260828
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: python-distributions
           path: dist/*
@@ -102,7 +102,7 @@ jobs:
             --seed 20260828 \
             --output benchmark-results.json
           cat benchmark-results.json
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: benchmark-evidence
           path: benchmark-results.json
