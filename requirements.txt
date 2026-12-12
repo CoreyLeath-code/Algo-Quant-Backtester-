@@ -20,7 +20,7 @@ python-dotenv>=1.2.4
 
 # Performance compilation acceleration
 numba>=0.58.1
-pyarrow>=15.0.0
+pyarrow>=25.0.1
 
 # Production-grade console logging utilities
 rich>=15.0.0
