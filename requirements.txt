@@ -15,7 +15,7 @@ lightgbm>=4.7.0
 mlflow>=3.18.1
 
 # Utilities & environment orchestration configurations
-pyyaml>=6.0.4
+pyyaml>=6.0.5
 python-dotenv>=1.2.4
 
 # Performance compilation acceleration
