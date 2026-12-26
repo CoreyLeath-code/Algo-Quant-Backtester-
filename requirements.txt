@@ -12,7 +12,7 @@ xgboost>=3.2.0
 lightgbm>=4.7.0
 
 # ML Experiment tracking & model versioning
-mlflow>=3.18.1
+mlflow>=3.18.2
 
 # Utilities & environment orchestration configurations
 pyyaml>=6.0.5
